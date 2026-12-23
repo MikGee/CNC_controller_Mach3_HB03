@@ -106,4 +106,6 @@ pendant_screen_test.exe
 - [openxhc](https://github.com/moonglow/openxhc)
 - [xhc4mach](https://github.com/Shaeto/xhc4mach)
 
-The plugin is based on the ShuttlePro sample from the Mach3 plugin SDK. No licence is granted here for that sample code or for any third-party files.
+## Licence
+
+The plugin is based on the ShuttlePro sample from the Mach3 plugin SDK. The files added for HB03 support are MIT licensed, as listed in [LICENSE](LICENSE). No licence is granted here for the sample code or for any third-party files.
