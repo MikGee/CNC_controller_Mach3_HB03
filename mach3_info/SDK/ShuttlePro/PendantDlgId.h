@@ -1,0 +1,1 @@
+#define IDD_PENDANT 4015

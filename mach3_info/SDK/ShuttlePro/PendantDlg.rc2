@@ -1,0 +1,12 @@
+// Pendant key setup. The labels and lists are created by PendantDlg.cpp.
+#include "PendantDlgId.h"
+
+IDD_PENDANT DIALOGEX 0, 0, 372, 196
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Pendant keys"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,258,176,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,314,176,50,14
+    PUSHBUTTON      "Restore defaults",1002,8,176,70,14
+END

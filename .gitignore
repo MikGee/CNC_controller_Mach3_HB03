@@ -1,0 +1,47 @@
+# mach3_info is third-party SDK material, except the plugin source and the headers it builds against
+/mach3_info/*
+!/mach3_info/SDK/
+/mach3_info/SDK/*
+!/mach3_info/SDK/ShuttlePro/
+!/mach3_info/SDK/MachIncludes/
+!/mach3_info/SDK/MachIncludes2009/
+
+# build output
+Debug/
+Release/
+*.dll
+*.exe
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.exp
+*.tlog
+*.tlb
+*.aps
+*.ncb
+*.suo
+*.user
+*.log
+
+# local working files
+/archives/
+/artifacts/
+/temp/
+.venv/
+__pycache__/
+.vs/
+.claude/settings.local.json
+
+# generated from MachDevice.idl by the build
+MachDevice_h.h
+MachDevice_i.c
+
+# third-party files you add locally (see README); never commit them
+/mach3_info/SDK/MachIncludes/
+/mach3_info/SDK/MachIncludes2009/
+/mach3_info/SDK/ShuttlePro/hid.lib
+/mach3_info/SDK/ShuttlePro/hidpi.h
+/mach3_info/SDK/ShuttlePro/hidsdi.h
+/mach3_info/SDK/ShuttlePro/hidusage.h
+/mach3_info/SDK/ShuttlePro/res/ShuttlePro v2.bmp
